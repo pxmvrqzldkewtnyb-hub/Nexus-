@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS Desktop",
+  "description": "Linux-inspired desktop environment and Android HOME launcher with floating windows, terminal, Code Studio, widgets, and customization engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
