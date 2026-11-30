@@ -23,10 +23,10 @@ A native Kotlin + Jetpack Compose Android HOME launcher and Linux-inspired deskt
 2. Ensure `ANDROID_SDK_ROOT` is configured.
 3. Run unit & Robolectric tests:
    ```bash
-   gradle :app:testDebugUnitTest
+   ./gradlew :app:testDebugUnitTest
    ```
 4. Build the installable debug APK:
    ```bash
-   gradle :app:assembleDebug
+   ./gradlew :app:assembleDebug
    ```
    The APK output is generated at `app/build/outputs/apk/debug/app-debug.apk`.
